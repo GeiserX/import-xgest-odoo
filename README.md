@@ -26,7 +26,7 @@ Rscript ClientesSAF14.R
 
 If you are choosing where Odoo runs after the migration, these pair well with import-xgest-odoo:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to host Odoo after the migration; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to host Odoo after the migration; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[Railway](https://railway.com?referralCode=QfZlHJ)** — run Odoo and its PostgreSQL database as managed services; **$20 credit** when you upgrade to a paid plan.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
